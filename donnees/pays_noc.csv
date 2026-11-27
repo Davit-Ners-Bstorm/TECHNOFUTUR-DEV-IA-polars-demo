@@ -1,0 +1,52 @@
+noc,pays,continent,historique
+USA,États-Unis,Amériques,non
+URS,Union soviétique,Europe,oui
+GER,Allemagne,Europe,non
+GBR,Royaume-Uni,Europe,non
+FRA,France,Europe,non
+ITA,Italie,Europe,non
+SWE,Suède,Europe,non
+CHN,Chine,Asie,non
+RUS,Russie,Europe,non
+AUS,Australie,Océanie,non
+GDR,Allemagne de l'Est,Europe,oui
+HUN,Hongrie,Europe,non
+JPN,Japon,Asie,non
+CAN,Canada,Amériques,non
+NOR,Norvège,Europe,non
+FIN,Finlande,Europe,non
+NED,Pays-Bas,Europe,non
+SUI,Suisse,Europe,non
+AUT,Autriche,Europe,non
+KOR,Corée du Sud,Asie,non
+POL,Pologne,Europe,non
+ROU,Roumanie,Europe,non
+FRG,Allemagne de l'Ouest,Europe,oui
+BUL,Bulgarie,Europe,non
+CUB,Cuba,Amériques,non
+DEN,Danemark,Europe,non
+TCH,Tchécoslovaquie,Europe,oui
+BEL,Belgique,Europe,non
+GRE,Grèce,Europe,non
+ESP,Espagne,Europe,non
+EUN,Équipe unifiée,Europe,oui
+UKR,Ukraine,Europe,non
+BRA,Brésil,Amériques,non
+NZL,Nouvelle-Zélande,Océanie,non
+KEN,Kenya,Afrique,non
+BLR,Biélorussie,Europe,non
+TUR,Turquie,Asie,non
+RSA,Afrique du Sud,Afrique,non
+YUG,Yougoslavie,Europe,oui
+CZE,Tchéquie,Europe,non
+KAZ,Kazakhstan,Asie,non
+JAM,Jamaïque,Amériques,non
+ARG,Argentine,Amériques,non
+IRI,Iran,Asie,non
+MEX,Mexique,Amériques,non
+PRK,Corée du Nord,Asie,non
+ETH,Éthiopie,Afrique,non
+CRO,Croatie,Europe,non
+AZE,Azerbaïdjan,Asie,non
+EST,Estonie,Europe,non
+LUX,Luxembourg,Europe,non
